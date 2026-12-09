@@ -1,20 +1,20 @@
 {
-  "name": "lupa",
-  "package": "lupa",
-  "version": "1.0.0",
-  "title": "مكتبة lupa — مكتبة lupa للغة APL للغة APL",
-  "description": "مكتبة lupa للغة APL. كلمات عربية للغة APL تلف حزمة lupa.",
-  "entry": "lupa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lupa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lupa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lupa"
+ "name": "lupa",
+ "package": "lupa",
+ "version": "1.0.0",
+ "title": "مكتبة lupa للغة APL",
+ "description": "مكتبة lupa للغة APL. كلمات عربية للغة APL تلف حزمة lupa.",
+ "entry": "lupa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lupa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lupa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lupa"
 }
