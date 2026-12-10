@@ -3,7 +3,7 @@
  "package": "lupa",
  "version": "1.0.0",
  "title": "مكتبة lupa للغة APL",
- "description": "مكتبة lupa للغة APL. كلمات عربية للغة APL تلف حزمة lupa.",
+ "description": "تشغيل Lua داخل بايثون بأسماء عربية: تحميل الوحدات وأقفال التنفيذ.",
  "entry": "lupa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
