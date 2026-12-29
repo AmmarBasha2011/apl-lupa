@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة lupa للغة APL
 
 مكتبة lupa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lupa`.
